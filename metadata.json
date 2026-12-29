@@ -1,0 +1,6 @@
+{
+  "name": "RocketProxy",
+  "description": "Rule-based proxy utility and local VPN traffic inspector for Android with multi-protocol URI parsing, subscription sync, latency testing, DoH DNS diagnostics, and configurable routing rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

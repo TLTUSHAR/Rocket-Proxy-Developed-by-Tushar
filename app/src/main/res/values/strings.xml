@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">RocketProxy</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_config">Config</string>
+    <string name="tab_data">Data</string>
+    <string name="tab_settings">Settings</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_disconnected">Not Connected</string>
+    <string name="vpn_notification_channel">RocketProxy Tunnel</string>
+    <string name="vpn_notification_disconnect">Disconnect</string>
+    <string name="splash_developer_credit">This app developed by Tushar</string>
+    <string name="contact_developer_title">Contact with Developer</string>
+    <string name="developer_name">Mr Tushar</string>
+    <string name="developer_phone">01911427539</string>
+    <string name="developer_facebook">facebook.com/MrTushar24</string>
+    <string name="developer_facebook_url">https://facebook.com/MrTushar24</string>
+</resources>
